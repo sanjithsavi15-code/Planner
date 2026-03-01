@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+/* A universal fallback just to ensure the background is always right */
+body {
+  background-color: #F4F5F7;
+  margin: 0;
+  padding: 0;
+}
